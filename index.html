@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>NeoTrade Terminal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="terminal">
+
+  <header>
+    <h1>NEOTRADE TERMINAL</h1>
+    <div class="search-box">
+      <input type="text" id="stockInput" placeholder="Enter Symbol (AAPL)">
+      <button onclick="getStock()">ANALYZE</button>
+    </div>
+  </header>
+
+  <div class="dashboard">
+
+    <div class="info-panel">
+      <h2 id="stockName">--</h2>
+      <p class="price">$<span id="stockPrice">--</span></p>
+      <p class="change" id="stockChange">--%</p>
+      <div class="status">Market Status: <span id="marketStatus">LIVE</span></div>
+    </div>
+
+    <div class="chart-panel">
+      <canvas id="chartCanvas"></canvas>
+    </div>
+
+    <div class="trade-panel">
+      <h3>Trade</h3>
+      <input type="number" id="quantity" placeholder="Quantity">
+      <button class="buy">BUY</button>
+      <button class="sell">SELL</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
